@@ -1,0 +1,15 @@
+/home/hermenegildo/Documentos/Projectos C#/Universidade/bin/Debug/net6.0/Universidade
+/home/hermenegildo/Documentos/Projectos C#/Universidade/bin/Debug/net6.0/Universidade.deps.json
+/home/hermenegildo/Documentos/Projectos C#/Universidade/bin/Debug/net6.0/Universidade.runtimeconfig.json
+/home/hermenegildo/Documentos/Projectos C#/Universidade/bin/Debug/net6.0/Universidade.dll
+/home/hermenegildo/Documentos/Projectos C#/Universidade/bin/Debug/net6.0/Universidade.pdb
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.csproj.AssemblyReference.cache
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.GeneratedMSBuildEditorConfig.editorconfig
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.AssemblyInfoInputs.cache
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.AssemblyInfo.cs
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.csproj.CoreCompileInputs.cache
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.dll
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/refint/Universidade.dll
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.pdb
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/Universidade.genruntimeconfig.cache
+/home/hermenegildo/Documentos/Projectos C#/Universidade/obj/Debug/net6.0/ref/Universidade.dll
